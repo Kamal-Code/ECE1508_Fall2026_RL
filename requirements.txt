@@ -1,0 +1,5 @@
+## Requirements
+
+Google Colab with Google Drive. PyTorch, Gymnasium, NumPy, and Matplotlib, all preinstalled in Colab. No GPU, the networks are two hidden layers of 128.
+OpenROAD is not installed by hand. `1_baseline_teacher.py` downloads a pinned build (`26Q4-3698-gd10e8f9c23`) on first run as well as the required libraries.
+
